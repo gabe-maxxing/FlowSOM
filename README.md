@@ -3,9 +3,9 @@
 [![Tests][badge-tests]][link-tests]
 [![Documentation][badge-docs]][link-docs]
 
-[badge-tests]: https://img.shields.io/github/actions/workflow/status/saeyslab/FlowSOM_Python/test.yaml?branch=main
+[badge-tests]: https://corvus.gent/assets/readme/badge-saeyslab-flowsom-python-test-yaml-huprkdb9.svg
 [link-tests]: https://github.com/saeyslab/FlowSOM_Python/actions/workflows/test.yaml
-[badge-docs]: https://img.shields.io/readthedocs/flowsom
+[badge-docs]: https://corvus.gent/assets/readme/badge-readthedocs-flowsom-j61v52e9.svg
 
 The complete FlowSOM package known from R, now available in Python!
 
